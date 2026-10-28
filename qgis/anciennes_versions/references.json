@@ -1,0 +1,18 @@
+{
+ "noyau_precedent": {
+  "version": "0.1.5",
+  "commit": "53ac2c3f9569c43b9ab9dfacc628b1897e849611",
+  "chemin_origine": "qgis/plugin/icones_ao_installateur/noyau.py",
+  "fichier": "qgis/anciennes_versions/noyau_0.1.5.py",
+  "sha256": "107458664c6b1defc0e613afe021a287c544bb7e22e8a4359821b1daf6a977c1",
+  "usage": "essai d'équivalence de scripts/tester_extension.py"
+ },
+ "ancienne_bibliotheque": {
+  "version": "avant le 2026-10-07",
+  "commit": "8407b272393c9e8e4ba75d3f19799b7ba9011206",
+  "chemin_origine": "qgis/collections/icones_ao/symbol/icones_ao.xml",
+  "fichier": "qgis/anciennes_versions/icones_ao_8407b27.xml",
+  "sha256": "32a8618724cb576727cc1ada1ddedc4d8966abfc78efb7766a72379c6f38f6b1",
+  "usage": "anciens noms et étiquettes du manifeste (scripts/construire_extension.py), essais de migration"
+ }
+}

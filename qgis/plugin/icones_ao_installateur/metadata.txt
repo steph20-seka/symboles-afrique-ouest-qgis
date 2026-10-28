@@ -1,0 +1,31 @@
+; Métadonnées de l'extension (identifiant technique : dossier icones_ao_installateur, inchangé). version est reprise
+; dans le manifeste et le nom du ZIP par scripts/construire_extension.py. Code sous GPL version 2 ou ultérieure
+; (fichier LICENSE), symboles sous CC BY 4.0 (LICENSE_SYMBOLES.txt) ; liens vers le dépôt public.
+; Textes affichés : apostrophe typographique, vocabulaire « symboles » (voir qgis/README.md). Les nombres de
+; symboles de description et about (total, points, lignes, surfaces) sont contrôlés par
+; scripts/tester_extension.py (égaux à ceux de la bibliothèque du ZIP).
+[general]
+name=Icônes Afrique de l’Ouest
+qgisMinimumVersion=3.44
+qgisMaximumVersion=4.99
+supportsQt6=True
+description=Installs 194 cartographic symbols for West Africa in QGIS, sorted by domain, status and type.
+about=Les symboles s’ajoutent au style par défaut de votre profil QGIS : 162 symboles de points, 10 de lignes et 22 de surfaces. Les versions monochromes portent « mono » à la fin de leur nom.
+    La forme indique le statut (carré formel, cercle coutumier, losange informel, triangle risque), la couleur indique le domaine.
+    Pour les trouver, ouvrez le choix d’un symbole et filtrez par étiquette « Domaine : … », « Statut : … » ou « Type : … ».
+    Installation : menu Extensions (Plugins en anglais) > Icônes Afrique de l’Ouest > Installer ou mettre à jour les symboles. Une copie de votre bibliothèque est faite avant toute modification. Retrait : menu « Désinstaller les symboles ».
+version=0.1.6
+changelog=Version 0.1.6:
+    * Version initiale : 194 symboles pour l’Afrique de l’Ouest (162 points, 10 lignes, 22 surfaces)
+    * Classement par domaine, statut et type, avec rappel des étiquettes après l’installation
+    * Installation, mise à jour et retrait des symboles depuis le menu de l’extension
+    * Copie de sauvegarde de votre bibliothèque avant toute modification
+author=STEPHANE K. SEKA
+email=Stephenseka33@gmail.com
+experimental=True
+tags=symbologie, symboles, svg, cartographie, afrique de l’ouest, légende, style, bibliothèque
+category=Plugins
+icon=icon.png
+homepage=https://github.com/steph20-seka/symboles-afrique-ouest-qgis
+tracker=https://github.com/steph20-seka/symboles-afrique-ouest-qgis/issues
+repository=https://github.com/steph20-seka/symboles-afrique-ouest-qgis

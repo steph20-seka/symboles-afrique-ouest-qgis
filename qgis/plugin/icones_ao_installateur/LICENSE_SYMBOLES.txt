@@ -1,0 +1,7 @@
+Symboles : licence Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Les symboles installés par cette extension (fichiers SVG et nomenclature) sont placés sous licence CC BY 4.0.
+Attribution : STEPHANE K. SEKA
+Texte de la licence : https://creativecommons.org/licenses/by/4.0/
+
+Le code de l'extension (fichiers .py) est sous licence GPL version 2 ou ultérieure : voir le fichier LICENSE.

@@ -1,0 +1,5 @@
+openpyxl>=3.1
+pillow>=10.0
+cairosvg>=2.7  # facultatif sous Windows : Inkscape peut le remplacer
+pandas>=1.5    # analyse du test
+matplotlib>=3.6

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"><title>DEC02 depot</title><g id="halo"><path d="M8.6 19.6 Q7.2 13.6 10.6 12.2 L11.3 11 H12.7 L13.4 12.2 Q16.8 13.6 15.4 19.6 Z" fill="param(outline) #FFFFFF" stroke="param(outline) #FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10.8 9.8 L12 11 L13.2 9.8" stroke="param(outline) #FFFFFF" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="4.5"/>
+<path d="M5.6 19.6 H7 M17 19.6 H18.4" stroke="param(outline) #FFFFFF" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="4.5"/></g><path d="M8.6 19.6 Q7.2 13.6 10.6 12.2 L11.3 11 H12.7 L13.4 12.2 Q16.8 13.6 15.4 19.6 Z" fill="param(fill) #1A1A1A"/>
+<path d="M10.8 9.8 L12 11 L13.2 9.8" stroke="param(fill) #1A1A1A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M5.6 19.6 H7 M17 19.6 H18.4" stroke="param(fill) #1A1A1A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>

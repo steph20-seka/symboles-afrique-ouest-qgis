@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"><title>EDU05 toque</title><g id="halo"><path d="M12 6 L18.4 9.2 L12 12.4 L5.6 9.2 Z" fill="param(outline) #FFFFFF" stroke="param(outline) #FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8.2 11.2 V14.8 Q12 16.8 15.8 14.8 V11.2 L12 13.1 Z" fill="param(outline) #FFFFFF" stroke="param(outline) #FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16.8 10 V14.6" stroke="param(outline) #FFFFFF" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="4.5"/><circle cx="16.8" cy="15.4" r="1.1" fill="param(outline) #FFFFFF" stroke="param(outline) #FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M12 6 L18.4 9.2 L12 12.4 L5.6 9.2 Z" fill="param(fill) #1A1A1A"/>
+<path d="M8.2 11.2 V14.8 Q12 16.8 15.8 14.8 V11.2 L12 13.1 Z" fill="param(fill) #1A1A1A"/>
+<path d="M16.8 10 V14.6" stroke="param(fill) #1A1A1A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="16.8" cy="15.4" r="1.1" fill="param(fill) #1A1A1A"/></svg>

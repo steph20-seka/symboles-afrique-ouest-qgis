@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"><title>DEC07 charrette</title><g id="halo"><path d="M10.4 10 Q11.2 7.4 13.2 8.2 Q14.8 6.6 16.4 8 Q17.6 8 17.8 10 Z" fill="param(outline) #FFFFFF" stroke="param(outline) #FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9.4 10 H18.4 V13.4 H9.4 Z M9.4 10.6 L5.6 9 M10.4 13.4 V17.6" stroke="param(outline) #FFFFFF" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="4.5"/>
+<circle cx="14.4" cy="15.6" r="2.4" fill="param(outline) #FFFFFF" stroke="param(outline) #FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M10.4 10 Q11.2 7.4 13.2 8.2 Q14.8 6.6 16.4 8 Q17.6 8 17.8 10 Z" fill="param(fill) #1A1A1A"/>
+<path d="M9.4 10 H18.4 V13.4 H9.4 Z M9.4 10.6 L5.6 9 M10.4 13.4 V17.6" stroke="param(fill) #1A1A1A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="14.4" cy="15.6" r="2.4" fill="param(fill) #1A1A1A"/></svg>
