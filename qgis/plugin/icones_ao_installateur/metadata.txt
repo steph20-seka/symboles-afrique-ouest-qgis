@@ -9,11 +9,19 @@ name=Icônes Afrique de l’Ouest
 qgisMinimumVersion=3.44
 qgisMaximumVersion=4.99
 supportsQt6=True
-description=Installs 194 cartographic symbols for West Africa in QGIS, sorted by domain, status and type.
+description=Installe dans QGIS 194 symboles cartographiques pour l’Afrique de l’Ouest, classés par domaine, statut et type. Installs 194 cartographic symbols for West Africa in QGIS, sorted by domain, status and type.
+description[fr]=Installe dans QGIS 194 symboles cartographiques pour l’Afrique de l’Ouest, classés par domaine, statut et type.
+description[en]=Installs 194 cartographic symbols for West Africa in QGIS, sorted by domain, status and type.
 about=Les symboles s’ajoutent au style par défaut de votre profil QGIS : 162 symboles de points, 10 de lignes et 22 de surfaces. Les versions monochromes portent « mono » à la fin de leur nom.
     La forme indique le statut (carré formel, cercle coutumier, losange informel, triangle risque), la couleur indique le domaine.
     Pour les trouver, ouvrez le choix d’un symbole et filtrez par étiquette « Domaine : … », « Statut : … » ou « Type : … ».
     Installation : menu Extensions (Plugins en anglais) > Icônes Afrique de l’Ouest > Installer ou mettre à jour les symboles. Une copie de votre bibliothèque est faite avant toute modification. Retrait : menu « Désinstaller les symboles ».
+    English: The symbols are added to the default style of your QGIS profile: 162 point, 10 line and 22 polygon symbols. Names ending in “mono” are monochrome versions. The shape shows the status (square formal, circle customary, diamond informal, triangle risk) and the colour shows the domain. To find them, open the symbol selector and filter by tag “Domaine : …”, “Statut : …” or “Type : …”. To install: Plugins menu > Icônes Afrique de l’Ouest > Installer ou mettre à jour les symboles. Your library is backed up before any change. The interface is in French.
+about[fr]=Les symboles s’ajoutent au style par défaut de votre profil QGIS : 162 symboles de points, 10 de lignes et 22 de surfaces. Les versions monochromes portent « mono » à la fin de leur nom.
+    La forme indique le statut (carré formel, cercle coutumier, losange informel, triangle risque), la couleur indique le domaine.
+    Pour les trouver, ouvrez le choix d’un symbole et filtrez par étiquette « Domaine : … », « Statut : … » ou « Type : … ».
+    Installation : menu Extensions (Plugins en anglais) > Icônes Afrique de l’Ouest > Installer ou mettre à jour les symboles. Une copie de votre bibliothèque est faite avant toute modification. Retrait : menu « Désinstaller les symboles ».
+about[en]=The symbols are added to the default style of your QGIS profile: 162 point, 10 line and 22 polygon symbols. Names ending in “mono” are monochrome versions. The shape shows the status (square formal, circle customary, diamond informal, triangle risk) and the colour shows the domain. To find them, open the symbol selector and filter by tag “Domaine : …”, “Statut : …” or “Type : …”. To install: Plugins menu > Icônes Afrique de l’Ouest > Installer ou mettre à jour les symboles. Your library is backed up before any change. The interface is in French.
 version=0.1.7
 changelog=Version 0.1.7:
     * Les erreurs secondaires sont écrites dans le journal des messages de QGIS
