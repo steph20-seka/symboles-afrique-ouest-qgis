@@ -98,7 +98,7 @@ DEPOT = "https://github.com/steph20-seka/symboles-afrique-ouest-qgis"   # dépô
 SPDX = "# SPDX-License-Identifier: GPL-2.0-or-later"              # première ligne de chaque fichier .py
 PRECEDENT = RACINE / "build" / "extension" / "precedent"           # ZIP de la version précédente (test de mise à jour)
 ARCHIVES = RACINE / "build" / "extension" / "archives"             # ZIP de versions plus anciennes (test de mise à jour)
-VERSION = "0.1.6"                  # version attendue dans metadata.txt (contrôles statiques)
+VERSION = "0.1.7"                  # version attendue dans metadata.txt (contrôles statiques)
 # Cœur de la version précédente (0.1.5) pour l'essai d'équivalence : copie versionnée, décrite (version, commit et
 # chemin d'origine, SHA-256) dans qgis/anciennes_versions/references.json ; empreinte vérifiée avant usage
 REFERENCES = RACINE / "qgis" / "anciennes_versions" / "references.json"

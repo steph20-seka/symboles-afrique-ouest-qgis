@@ -14,8 +14,10 @@ about=Les symboles s’ajoutent au style par défaut de votre profil QGIS : 162 
     La forme indique le statut (carré formel, cercle coutumier, losange informel, triangle risque), la couleur indique le domaine.
     Pour les trouver, ouvrez le choix d’un symbole et filtrez par étiquette « Domaine : … », « Statut : … » ou « Type : … ».
     Installation : menu Extensions (Plugins en anglais) > Icônes Afrique de l’Ouest > Installer ou mettre à jour les symboles. Une copie de votre bibliothèque est faite avant toute modification. Retrait : menu « Désinstaller les symboles ».
-version=0.1.6
-changelog=Version 0.1.6:
+version=0.1.7
+changelog=Version 0.1.7:
+    * Les erreurs secondaires sont écrites dans le journal des messages de QGIS
+    Version 0.1.6:
     * Version initiale : 194 symboles pour l’Afrique de l’Ouest (162 points, 10 lignes, 22 surfaces)
     * Classement par domaine, statut et type, avec rappel des étiquettes après l’installation
     * Installation, mise à jour et retrait des symboles depuis le menu de l’extension

@@ -10,7 +10,7 @@ sauvegarde ; tout le reste est en couleur normale (WindowText). Le logo est lu d
 (net à 125, 150 et 200 %) ; icon.png reste l'icône de metadata.txt et du menu.
 Compatible QGIS 3.44 (Qt5) et QGIS 4 (Qt6) : imports par qgis.PyQt, énumérations sous leur forme complète.
 """
-import xml.etree.ElementTree as ET
+import xml.etree.ElementTree as ET  # nosec B405 : ne lit que la bibliothèque livrée avec l'extension
 from pathlib import Path
 
 from qgis.core import QgsMessageLog, QgsStyle
@@ -415,7 +415,7 @@ def detail_desinstallation(rapport, parent=None):
 def _nombre_disponible():
     """Nombre de symboles fournis avec l'extension (lu dans sa bibliothèque)."""
     try:
-        return len(ET.parse(noyau.XML).getroot().find("symbols").findall("symbol"))
+        return len(ET.parse(noyau.XML).getroot().find("symbols").findall("symbol"))  # nosec B314 : fichier livré
     except (OSError, ET.ParseError, AttributeError):
         return None
 

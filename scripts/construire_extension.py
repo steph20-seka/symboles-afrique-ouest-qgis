@@ -88,7 +88,7 @@ def manifeste(version, fichiers, commit):
             "collection_resource_sharing": meta["icones_ao"]["name"],
             "anciens_noms": [n for n, _, _ in anciens],
             "anciennes_etiquettes": sorted({t for _, tags, _ in anciens for t in tags}),
-            "commit": commit}
+            "commit": commit[:7]}
 
 
 def construire(reference="HEAD"):

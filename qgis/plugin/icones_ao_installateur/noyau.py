@@ -179,8 +179,8 @@ def ecrire_preference(valeur):
     erreur ne doit pas faire échouer une installation déjà réussie."""
     try:
         QgsSettings().setValue(CLE_BANDEAU, valeur)
-    except Exception:
-        pass
+    except Exception as e:
+        QgsMessageLog.logMessage(f"Préférence non enregistrée : {e!r}", "Icônes Afrique de l’Ouest")
 
 
 def invitation():
